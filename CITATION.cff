@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite our paper."
+type: dataset
+title: "Fjord5G"
+authors:
+  - family-names: Denizer
+    given-names: Birkan
+  - family-names: Dohse
+    given-names: Nils
+  - family-names: Landsiedel
+    given-names: Olaf
+license: CC-BY-4.0
+repository-code: "https://github.com/ds-kiel/Fjord5G"
+preferred-citation:
+  type: conference-paper
+  title: "Fjord5G: A Comprehensive 5G Dataset for Coastal Maritime Connectivity"
+  authors:
+    - family-names: Denizer
+      given-names: Birkan
+    - family-names: Dohse
+      given-names: Nils
+    - family-names: Landsiedel
+      given-names: Olaf
+  collection-title: "2025 IEEE 101st Vehicular Technology Conference (VTC2025-Spring)"
+  conference:
+    name: "2025 IEEE 101st Vehicular Technology Conference (VTC2025-Spring)"
+  publisher:
+    name: "IEEE"
+  year: 2025
+  month: 6
+  start: 1
+  end: 5
+  doi: 10.1109/VTC2025-Spring65109.2025.11174898
